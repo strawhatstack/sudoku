@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# Xcode
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Design references
+DesignReferences/
+
+# Temporary files
+*.tmp
+*.swp
+
+# Local secrets
+.env
+.env.*
